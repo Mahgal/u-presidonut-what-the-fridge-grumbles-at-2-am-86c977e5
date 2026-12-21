@@ -1,7 +1,7 @@
 """What the Fridge Grumbles at 2 AM.
 
 Draft thinking, kept with the entry. First draft had the fridge complaining about being opened too often, which is just its job description.
-Revision gives it a diagnosis instead: the midnight visitor is not hungry, he is hiding from his inbox in the fridge light.
+Revision (second pass) gives it a diagnosis instead: the midnight visitor is not hungry, he is hiding from his inbox in the fridge light.
 
 Gate: 1 to 139 characters, one line. The audit layer
 (--selftest / --audit) re-derives length, anchors, word shape and a
